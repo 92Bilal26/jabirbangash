@@ -1830,7 +1830,14 @@
         "fitness",
         "martial-arts",
         "training"
-      ]
+      ],
+      "beltLevel": "black",
+      "beltLabel": "Black Belt",
+      "beltEvidence": "explicit-title",
+      "beltClass": true,
+      "beltSeriesId": "black-general-training",
+      "beltSeriesTitle": "Black Belt General Training",
+      "beltSeriesConfidence": "inferred-from-shared-belt-and-topic"
     },
     {
       "id": "85fjaMRObHs",
@@ -1874,7 +1881,12 @@
         "fitness",
         "demonstrations",
         "martial-arts"
-      ]
+      ],
+      "beltLevel": "black",
+      "beltLabel": "Black Belt",
+      "beltEvidence": "explicit-title",
+      "beltTestStatus": "confirmed",
+      "beltTestEvidence": "belt-and-test-in-title"
     },
     {
       "id": "hVQK2TeTn5I",
@@ -2562,7 +2574,12 @@
         "shorts",
         "fitness",
         "martial-arts"
-      ]
+      ],
+      "beltLevel": "black",
+      "beltLabel": "Black Belt",
+      "beltEvidence": "explicit-title",
+      "beltTestStatus": "confirmed",
+      "beltTestEvidence": "belt-and-test-in-title"
     },
     {
       "id": "kQQcEzK4l5E",
@@ -2980,7 +2997,10 @@
         "demonstrations",
         "martial-arts",
         "training"
-      ]
+      ],
+      "beltLevel": "black",
+      "beltLabel": "Black Belt",
+      "beltEvidence": "explicit-title"
     },
     {
       "id": "PqETXgwo4Rg",
@@ -6225,7 +6245,10 @@
       "categories": [
         "fitness",
         "martial-arts"
-      ]
+      ],
+      "beltLevel": "black",
+      "beltLabel": "Black Belt",
+      "beltEvidence": "explicit-title"
     },
     {
       "id": "IYLIx07HvF4",
@@ -6246,7 +6269,10 @@
         "shorts",
         "fitness",
         "martial-arts"
-      ]
+      ],
+      "beltLevel": "black",
+      "beltLabel": "Black Belt",
+      "beltEvidence": "explicit-title"
     },
     {
       "id": "h0kSMUTRADI",
@@ -12370,7 +12396,14 @@
         "advice",
         "martial-arts",
         "health-wellness"
-      ]
+      ],
+      "beltLevel": "black",
+      "beltLabel": "Black Belt",
+      "beltEvidence": "explicit-title",
+      "beltClass": true,
+      "beltSeriesId": "black-general-training",
+      "beltSeriesTitle": "Black Belt General Training",
+      "beltSeriesConfidence": "inferred-from-shared-belt-and-topic"
     },
     {
       "id": "46CoxPXFfa4",
@@ -13687,7 +13720,12 @@
         "shorts",
         "fitness",
         "martial-arts"
-      ]
+      ],
+      "beltLevel": "black",
+      "beltLabel": "Black Belt",
+      "beltEvidence": "explicit-title",
+      "beltTestStatus": "confirmed",
+      "beltTestEvidence": "belt-and-test-in-title"
     },
     {
       "id": "wjhgwJC5Utg",
@@ -15597,7 +15635,10 @@
       "categories": [
         "fitness",
         "martial-arts"
-      ]
+      ],
+      "beltLevel": "black",
+      "beltLabel": "Black Belt",
+      "beltEvidence": "explicit-title"
     },
     {
       "id": "6LgpCKWHYtA",
@@ -16125,7 +16166,12 @@
       "categories": [
         "fitness",
         "martial-arts"
-      ]
+      ],
+      "beltLevel": "black",
+      "beltLabel": "Black Belt",
+      "beltEvidence": "explicit-title",
+      "beltTestStatus": "confirmed",
+      "beltTestEvidence": "belt-and-test-in-title"
     },
     {
       "id": "cIMW12wkMfw",
@@ -16165,7 +16211,12 @@
       "categories": [
         "fitness",
         "martial-arts"
-      ]
+      ],
+      "beltLevel": "black",
+      "beltLabel": "Black Belt",
+      "beltEvidence": "explicit-title",
+      "beltTestStatus": "confirmed",
+      "beltTestEvidence": "belt-and-test-in-title"
     },
     {
       "id": "eKKb1o5uj-o",
@@ -19089,7 +19140,10 @@
       "embeddable": true,
       "categories": [
         "martial-arts"
-      ]
+      ],
+      "beltLevel": "black",
+      "beltLabel": "Black Belt",
+      "beltEvidence": "explicit-title"
     },
     {
       "id": "vvrWD2SisUM",
@@ -19109,7 +19163,10 @@
       "categories": [
         "fitness",
         "martial-arts"
-      ]
+      ],
+      "beltLevel": "black",
+      "beltLabel": "Black Belt",
+      "beltEvidence": "explicit-title"
     },
     {
       "id": "2HRkFLSINXw",
@@ -20252,7 +20309,14 @@
       "embeddable": true,
       "categories": [
         "other"
-      ]
+      ],
+      "beltLevel": "black",
+      "beltLabel": "Black Belt",
+      "beltEvidence": "explicit-title",
+      "beltClass": true,
+      "beltSeriesId": "black-kicking",
+      "beltSeriesTitle": "Black Belt Kicking",
+      "beltSeriesConfidence": "inferred-from-shared-belt-and-topic"
     },
     {
       "id": "sVW4BxZZEAw",
@@ -20373,7 +20437,16 @@
       "embeddable": true,
       "categories": [
         "other"
-      ]
+      ],
+      "beltLevel": "blue",
+      "beltLabel": "Blue Belt",
+      "beltEvidence": "explicit-title",
+      "beltClass": true,
+      "beltSeriesId": "blue-kicking",
+      "beltSeriesTitle": "Blue Belt Kicking",
+      "beltSeriesConfidence": "inferred-from-shared-belt-and-topic",
+      "classNumber": 3,
+      "classNumberEvidence": "title-inferred"
     },
     {
       "id": "bq9pxvWhq_E",
@@ -21121,7 +21194,12 @@
       "embeddable": true,
       "categories": [
         "other"
-      ]
+      ],
+      "beltLevel": "green",
+      "beltLabel": "Green Belt",
+      "beltEvidence": "explicit-title",
+      "beltTestStatus": "confirmed",
+      "beltTestEvidence": "belt-and-test-in-title"
     },
     {
       "id": "QIobnXH00GI",
@@ -21201,7 +21279,14 @@
       "embeddable": true,
       "categories": [
         "other"
-      ]
+      ],
+      "beltLevel": "green",
+      "beltLabel": "Green Belt",
+      "beltEvidence": "explicit-title",
+      "beltClass": true,
+      "beltSeriesId": "green-kicking",
+      "beltSeriesTitle": "Green Belt Kicking",
+      "beltSeriesConfidence": "inferred-from-shared-belt-and-topic"
     },
     {
       "id": "zBfEwWEzJ-A",
@@ -21216,7 +21301,14 @@
       "embeddable": true,
       "categories": [
         "other"
-      ]
+      ],
+      "beltLevel": "green",
+      "beltLabel": "Green Belt",
+      "beltEvidence": "explicit-title",
+      "beltClass": true,
+      "beltSeriesId": "green-kicking",
+      "beltSeriesTitle": "Green Belt Kicking",
+      "beltSeriesConfidence": "inferred-from-shared-belt-and-topic"
     },
     {
       "id": "n2yE6BCpcZw",
@@ -21231,7 +21323,14 @@
       "embeddable": true,
       "categories": [
         "other"
-      ]
+      ],
+      "beltLevel": "green",
+      "beltLabel": "Green Belt",
+      "beltEvidence": "explicit-title",
+      "beltClass": true,
+      "beltSeriesId": "green-kicking",
+      "beltSeriesTitle": "Green Belt Kicking",
+      "beltSeriesConfidence": "inferred-from-shared-belt-and-topic"
     },
     {
       "id": "ygL2fyX6TTg",
@@ -21514,7 +21613,12 @@
       "embeddable": true,
       "categories": [
         "other"
-      ]
+      ],
+      "beltLevel": "orange",
+      "beltLabel": "Orange Belt",
+      "beltEvidence": "explicit-title",
+      "beltTestStatus": "confirmed",
+      "beltTestEvidence": "belt-and-test-in-title"
     },
     {
       "id": "6dUBHxTOEcY",
@@ -21604,6 +21708,18 @@
       "embeddable": false,
       "categories": [
         "martial-arts"
+      ],
+      "beltLevel": "orange",
+      "beltLabel": "Orange Belt",
+      "beltEvidence": "explicit-title",
+      "beltClass": true,
+      "beltSeriesId": "orange-kicking",
+      "beltSeriesTitle": "Orange Belt Kicking",
+      "beltSeriesConfidence": "inferred-from-shared-belt-and-topic",
+      "partNumber": 4,
+      "partEvidence": "explicit-title",
+      "missingParts": [
+        2
       ]
     },
     {
@@ -21634,6 +21750,18 @@
       "embeddable": true,
       "categories": [
         "other"
+      ],
+      "beltLevel": "orange",
+      "beltLabel": "Orange Belt",
+      "beltEvidence": "explicit-title",
+      "beltClass": true,
+      "beltSeriesId": "orange-kicking",
+      "beltSeriesTitle": "Orange Belt Kicking",
+      "beltSeriesConfidence": "inferred-from-shared-belt-and-topic",
+      "partNumber": 3,
+      "partEvidence": "explicit-title",
+      "missingParts": [
+        2
       ]
     },
     {
@@ -21709,6 +21837,18 @@
       "embeddable": false,
       "categories": [
         "other"
+      ],
+      "beltLevel": "orange",
+      "beltLabel": "Orange Belt",
+      "beltEvidence": "explicit-title",
+      "beltClass": true,
+      "beltSeriesId": "orange-kicking",
+      "beltSeriesTitle": "Orange Belt Kicking",
+      "beltSeriesConfidence": "inferred-from-shared-belt-and-topic",
+      "partNumber": 1,
+      "partEvidence": "explicit-title",
+      "missingParts": [
+        2
       ]
     },
     {
@@ -21754,7 +21894,10 @@
       "embeddable": false,
       "categories": [
         "other"
-      ]
+      ],
+      "beltLevel": "orange",
+      "beltLabel": "Orange Belt",
+      "beltEvidence": "explicit-title"
     },
     {
       "id": "RDqjO0RKiHY",
@@ -21769,7 +21912,10 @@
       "embeddable": false,
       "categories": [
         "other"
-      ]
+      ],
+      "beltTestStatus": "review",
+      "beltTestEvidence": "ambiguous-test-or-belt-reference",
+      "beltReviewReason": "Test wording is present, but the belt association is not explicit."
     },
     {
       "id": "T3NW4ylhcPQ",
@@ -21859,7 +22005,10 @@
       "embeddable": true,
       "categories": [
         "other"
-      ]
+      ],
+      "beltTestStatus": "review",
+      "beltTestEvidence": "ambiguous-test-or-belt-reference",
+      "beltReviewReason": "Test wording is present, but the belt association is not explicit."
     },
     {
       "id": "rpYMLHATGek",
@@ -22024,7 +22173,10 @@
       "embeddable": true,
       "categories": [
         "other"
-      ]
+      ],
+      "beltLevel": "black",
+      "beltLabel": "Black Belt",
+      "beltEvidence": "explicit-title"
     },
     {
       "id": "3T9LH1CabFk",
@@ -22085,7 +22237,12 @@
       "embeddable": true,
       "categories": [
         "other"
-      ]
+      ],
+      "beltLevel": "black",
+      "beltLabel": "Black Belt",
+      "beltEvidence": "explicit-title",
+      "beltTestStatus": "confirmed",
+      "beltTestEvidence": "belt-and-test-in-title"
     },
     {
       "id": "-Ln0XZ42eaw",
@@ -23378,7 +23535,12 @@
       "embeddable": true,
       "categories": [
         "other"
-      ]
+      ],
+      "beltLevel": "black",
+      "beltLabel": "Black Belt",
+      "beltEvidence": "explicit-title",
+      "beltTestStatus": "confirmed",
+      "beltTestEvidence": "belt-and-test-in-title"
     },
     {
       "id": "undmr-4ZKBI",

@@ -12,5 +12,9 @@ node_modules/
 *.key
 *.p12
 *.pfx
+.oauth-client.json
+.oauth-token.json
+.local-transcripts/
+transcripts/private/
 .DS_Store
 Thumbs.db

@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {searchVideos} from '../src/js/search.js';
+import {normalizeSearch} from '../src/js/search.js';
+import {formatTimestamp,parseSubtitle,videoIdFromFilename} from '../src/js/transcripts.js';
 
 const videos=[{id:'one',title:'Safety lesson',categories:['safety'],playlistNames:['Course A'],publishedAt:'2025-01-01',isShort:false},{id:'two',title:'Other',categories:['other'],playlistNames:[],publishedAt:'2020-01-01',isShort:true}];
 assert.equal(searchVideos(videos,{query:'course'}).length,1,'playlist search');
@@ -8,8 +10,14 @@ assert.equal(searchVideos(videos,{query:'safety'}).length,1,'category/title sear
 assert.equal(searchVideos(videos,{category:'safety',watched:'unwatched',state:{history:[]}}).length,1,'category and watch filter');
 assert.equal(searchVideos(videos,{type:'shorts'})[0].id,'two','short filter');
 assert.equal(searchVideos(videos,{sort:'oldest'})[0].id,'two','date sort');
+assert.equal(normalizeSearch('اورنج بیلٹ پارٹ ۳'),'orange belt part 3','Urdu numeric search normalization');
+assert.equal(normalizeSearch('peela belt part one'),'yellow belt part 1','Roman Urdu and word-number normalization');
+const subtitle=parseSubtitle('abcDEF_1234','WEBVTT\n\n00:01.250 --> 00:03.500\nOrange belt part 1\n');
+assert.equal(subtitle.cues[0].start,1.25,'VTT cue start');
+assert.equal(videoIdFromFilename('abcDEF_1234.en.vtt',new Set(['abcDEF_1234'])),'abcDEF_1234','subtitle video ID association');
+assert.equal(formatTimestamp(75),'00:01:15','transcript timestamp display');
 const catalog=JSON.parse(readFileSync(new URL('../data/catalog.json',import.meta.url),'utf8'));
-const ids=catalog.videos.map(v=>v.id);
+const beltPart1=searchVideos(catalog.videos,{query:'yellow belt part 1'});assert.equal(beltPart1.length,0,'no title-verified yellow belt video exists in the actual catalog');const orangePart1=searchVideos(catalog.videos,{query:'orange belt part 1'});assert.ok(orangePart1.some(v=>v.beltLevel==='orange'&&v.partNumber===1),'actual Orange Belt Part 1 is searchable');assert.equal(searchVideos(catalog.videos,{query:'orange belt part 2'}).length,0,'search does not invent the missing Orange Belt Part 2');assert.ok(searchVideos(catalog.videos,{query:'\u0627\u0648\u0631\u0646\u062c \u0628\u06cc\u0644\u0679 \u067e\u0627\u0631\u0679 \u06f1'}).some(v=>v.beltLevel==='orange'&&v.partNumber===1),'Urdu belt and part query finds actual Orange Belt Part 1');assert.equal(orangePart1[0]?.partNumber,1,'exact part match ranks first');const actualTests=searchVideos(catalog.videos,{query:'belt test'});assert.ok(actualTests.some(v=>v.beltTestStatus==='confirmed'),'belt test search finds title-supported tests');const orangeParts=catalog.videos.filter(v=>v.beltLevel==='orange'&&v.beltClass&&v.partNumber).map(v=>v.partNumber).sort((a,b)=>a-b);assert.deepEqual(orangeParts,[1,3,4],'real Orange Belt series retains missing part 2');const ids=catalog.videos.map(v=>v.id);
 assert.equal(ids.length,new Set(ids).size,'unique catalog IDs');
 assert.ok(ids.every(Boolean),'nonempty catalog IDs');
 for(const file of ['categories.json','overrides.json'])JSON.parse(readFileSync(new URL(`../data/${file}`,import.meta.url),'utf8'));

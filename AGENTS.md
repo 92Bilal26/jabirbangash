@@ -21,3 +21,8 @@
 ## Validation
 - Run `npm test` after data/classification changes. Add tests for behavior changes.
 - Check JSON syntax and keep the service worker app-shell-only.
+
+## Belt and transcript behavior
+- `scripts/belt_groups.py` derives belt, class/part, test, and review labels from verified catalog titles. Never fill missing part numbers. Series inferred from shared belt/topic evidence must remain identified as inferred. `data/belt_overrides.json` is keyed by verified video ID.
+- Transcript search is optional. Browser-imported VTT/SRT cues stay in local IndexedDB and are not published. OAuth caption downloads require permission to edit the video's captions; never assume an API key can download transcripts. OAuth credentials and downloaded local captions stay ignored.
+- Keep belt navigation and filter controls keyboard accessible and responsive.

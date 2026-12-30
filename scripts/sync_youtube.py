@@ -4,8 +4,10 @@ from datetime import datetime, timezone
 from pathlib import Path
 try:
     from .classify import apply
+    from .belt_groups import apply_belt_labels
 except ImportError:
     from classify import apply
+    from belt_groups import apply_belt_labels
 
 ROOT=Path(__file__).resolve().parents[1]
 CATALOG=ROOT/'data/catalog.json'
@@ -124,6 +126,8 @@ def main():
     updated=(api_sync(key,old) if full else api_incremental(key,old)) if key else rss_sync(old)
     config=load_json(ROOT/'data/categories.json',{'rules':[]}); overrides=load_json(ROOT/'data/overrides.json',{})
     updated['videos']=apply(updated['videos'],updated.get('playlists',[]),config,overrides)
+    belt_overrides=load_json(ROOT/'data/belt_overrides.json',{})
+    updated['videos']=apply_belt_labels(updated['videos'],belt_overrides)
     ids=[v.get('id') for v in updated['videos']]
     if any(not i for i in ids) or len(ids)!=len(set(ids)):raise RuntimeError('Catalog validation failed: missing or duplicate video IDs.')
     CATALOG.write_text(json.dumps(updated,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

@@ -4,7 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node tests/run.mjs && python -m unittest tests.test_sync -v",
-    "sync": "python scripts/sync_youtube.py"
+    "test": "node tests/run.mjs && python -m unittest tests.test_sync tests.test_belts -v",
+    "sync": "python scripts/sync_youtube.py",
+    "build": "python scripts/build_site.py"
   }
 }
