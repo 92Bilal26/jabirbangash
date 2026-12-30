@@ -1,0 +1,232 @@
+{
+  "categories": [
+    {
+      "id": "training",
+      "en": "Training Classes",
+      "ur": "تربیتی کلاسیں"
+    },
+    {
+      "id": "self-defence",
+      "en": "Self Defence",
+      "ur": "دفاعِ ذات"
+    },
+    {
+      "id": "fitness",
+      "en": "Physical Fitness",
+      "ur": "جسمانی فٹنس"
+    },
+    {
+      "id": "safety",
+      "en": "Safety & Awareness",
+      "ur": "حفاظت اور آگاہی"
+    },
+    {
+      "id": "personal-development",
+      "en": "Personal Development",
+      "ur": "شخصی ترقی"
+    },
+    {
+      "id": "advice",
+      "en": "Advice & Guidance",
+      "ur": "مشورہ اور رہنمائی"
+    },
+    {
+      "id": "demonstrations",
+      "en": "Demonstrations",
+      "ur": "عملی مظاہرے"
+    },
+    {
+      "id": "qa",
+      "en": "Questions & Answers",
+      "ur": "سوال و جواب"
+    },
+    {
+      "id": "shorts",
+      "en": "Shorts",
+      "ur": "شارٹس"
+    },
+    {
+      "id": "other",
+      "en": "Other Videos",
+      "ur": "دیگر ویڈیوز"
+    },
+    {
+      "id": "martial-arts",
+      "en": "Martial Arts",
+      "ur": "????? ???"
+    },
+    {
+      "id": "health-wellness",
+      "en": "Health & Wellness",
+      "ur": "??? ??? ???????"
+    }
+  ],
+  "rules": [
+    {
+      "category": "training",
+      "keywords": [
+        "training class",
+        "lesson",
+        "class ",
+        "کلاس",
+        "تربیت",
+        "dars"
+      ]
+    },
+    {
+      "category": "self-defence",
+      "keywords": [
+        "self defence",
+        "self defense",
+        "self-protection",
+        "دفاع",
+        "bachao"
+      ]
+    },
+    {
+      "category": "fitness",
+      "keywords": [
+        "fitness",
+        "exercise",
+        "workout",
+        "فٹنس",
+        "ورزش"
+      ]
+    },
+    {
+      "category": "safety",
+      "keywords": [
+        "safety",
+        "awareness",
+        "emergency",
+        "حفاظت",
+        "آگاہی"
+      ]
+    },
+    {
+      "category": "personal-development",
+      "keywords": [
+        "personal development",
+        "confidence",
+        "discipline",
+        "شخصی ترقی"
+      ]
+    },
+    {
+      "category": "advice",
+      "keywords": [
+        "advice",
+        "guidance",
+        "tips",
+        "مشورہ",
+        "رہنمائی",
+        "nasihat"
+      ]
+    },
+    {
+      "category": "demonstrations",
+      "keywords": [
+        "demonstration",
+        "demo",
+        "technique",
+        "عملی مظاہرہ"
+      ]
+    },
+    {
+      "category": "qa",
+      "keywords": [
+        "question and answer",
+        "q&a",
+        " سوال",
+        "جواب",
+        "sawal"
+      ]
+    },
+    {
+      "category": "martial-arts",
+      "keywords": [
+        "martial art",
+        "martial arts",
+        "karate",
+        "combat sport",
+        "grand master",
+        "????? ????",
+        "?????"
+      ]
+    },
+    {
+      "category": "health-wellness",
+      "keywords": [
+        "health",
+        "wellness",
+        "health tips",
+        "natural remedy",
+        "remedies",
+        "pain relief",
+        "pressure point",
+        "sehat",
+        "tandurusti",
+        "dard",
+        "ghutna",
+        "kamar dard",
+        "???",
+        "???",
+        "?????",
+        "????"
+      ]
+    },
+    {
+      "category": "training",
+      "keywords": [
+        "training class",
+        "training session",
+        "karate academy",
+        "lesson",
+        "class ",
+        "????",
+        "?????",
+        "???",
+        "dars",
+        "training"
+      ]
+    },
+    {
+      "category": "safety",
+      "keywords": [
+        "first aid",
+        "choking",
+        "emergency",
+        "safety",
+        "hifazat",
+        "madad",
+        "??????? ??? ?????",
+        "?????"
+      ]
+    },
+    {
+      "category": "advice",
+      "keywords": [
+        "advice",
+        "guidance",
+        "tips",
+        "?????",
+        "???????",
+        "nasihat",
+        "tips",
+        "tarika",
+        "tareeqa"
+      ]
+    },
+    {
+      "category": "demonstrations",
+      "keywords": [
+        "demonstration",
+        "demo",
+        "technique",
+        "press this point",
+        "???? ??????",
+        "???? ??????"
+      ]
+    }
+  ]
+}

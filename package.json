@@ -1,0 +1,10 @@
+{
+  "name": "jabirbangash-video-library",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/run.mjs && python -m unittest tests.test_sync -v",
+    "sync": "python scripts/sync_youtube.py"
+  }
+}
