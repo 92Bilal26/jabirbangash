@@ -8,10 +8,10 @@
     "verified": true
   },
   "sync": {
-    "mode": "api-complete",
+    "mode": "api-incremental",
     "catalogComplete": true,
-    "lastSuccessfulSync": "2026-12-30T14:46:30.629942+00:00",
-    "message": "Complete public uploads playlist imported through YouTube Data API v3."
+    "lastSuccessfulSync": "2026-12-30T14:51:25.711165+00:00",
+    "message": "Latest 50 uploads and their public metadata refreshed through YouTube Data API v3."
   },
   "videos": [
     {
