@@ -10,7 +10,7 @@
   "sync": {
     "mode": "api-incremental",
     "catalogComplete": true,
-    "lastSuccessfulSync": "2027-01-01T03:40:09.255940+00:00",
+    "lastSuccessfulSync": "2027-01-01T12:26:37.098296+00:00",
     "message": "Latest 50 uploads and their public metadata refreshed through YouTube Data API v3."
   },
   "videos": [
