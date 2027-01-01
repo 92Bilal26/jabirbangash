@@ -10,7 +10,7 @@
   "sync": {
     "mode": "api-incremental",
     "catalogComplete": true,
-    "lastSuccessfulSync": "2027-01-01T12:26:37.098296+00:00",
+    "lastSuccessfulSync": "2027-01-01T20:21:53.210154+00:00",
     "message": "Latest 50 uploads and their public metadata refreshed through YouTube Data API v3."
   },
   "videos": [
@@ -25214,6 +25214,21 @@
       "categories": [
         "shorts",
         "training"
+      ]
+    },
+    {
+      "id": "FZGnrbQUsbY",
+      "title": "This Video Is Specially For Pakistanis, Indians & Bengalis Living Abroad",
+      "description": "This video is specially made for all our brothers and sisters living abroad - Pakistanis, Indians and Bengalis.\n\nNo matter how far you are from home, this message is for you. We miss you, we remember you, and we pray for you always.\n\nIf you are living in UK, USA, Canada, Europe, Gulf or anywhere abroad, watch this video till the end.\n\nDon't forget to LIKE, SHARE and SUBSCRIBE for more videos.\n\nLove you all, stay blessed! ❤️\n\n#Overseas #Pakistani #Indian #Bengali #AbroadLife",
+      "publishedAt": "2027-01-01T13:22:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/FZGnrbQUsbY/hqdefault.jpg",
+      "durationSeconds": 289,
+      "isShort": false,
+      "playlistIds": [],
+      "playlistNames": [],
+      "embeddable": true,
+      "categories": [
+        "other"
       ]
     }
   ],
