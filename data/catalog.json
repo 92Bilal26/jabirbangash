@@ -10,7 +10,7 @@
   "sync": {
     "mode": "api-incremental",
     "catalogComplete": true,
-    "lastSuccessfulSync": "2027-01-02T08:25:54.837380+00:00",
+    "lastSuccessfulSync": "2027-01-02T15:43:07.139135+00:00",
     "message": "Latest 50 uploads and their public metadata refreshed through YouTube Data API v3."
   },
   "videos": [
@@ -25229,6 +25229,23 @@
       "embeddable": true,
       "categories": [
         "other"
+      ]
+    },
+    {
+      "id": "ZNj0Apw5N84",
+      "title": "Your Child Is Vaping? You Must Watch This Video",
+      "description": "Your Child Is Vaping? You Must Watch This Video\n\nIn this video, I want to share a real incident from my club. A 17-year-old boy was vaping inside the club, so I asked him to leave.\n\nMy goal was not to insult him. My goal was to protect his health and to protect the discipline of my club.\n\nVaping is very dangerous for young boys. It destroys lungs, weakens the body, and affects focus and future. Parents must check what their children are doing.\n\nIf you are a parent, please watch this full video and talk to your child with love. Stop them before it becomes a habit.\n\nDo you think I did the right thing? Tell me in the comments.\n\nSubscribe for more real life lessons and training videos.\n\n#Vaping #StopVaping #ChildHealth #ParentsMustWatch #RealStory #ClubLife #CoachLife #SayNoToVape #HealthyLife",
+      "publishedAt": "2027-01-02T13:14:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZNj0Apw5N84/hqdefault.jpg",
+      "durationSeconds": 390,
+      "isShort": false,
+      "playlistIds": [],
+      "playlistNames": [],
+      "embeddable": true,
+      "categories": [
+        "training",
+        "personal-development",
+        "health-wellness"
       ]
     }
   ],
